@@ -1,4 +1,4 @@
-**This is an unofficial continuation of [Amethyst Cutting](https://modrinth.com/datapack/amethyst-cutting) datapack/mod made by [greenclaw](https://modrinth.com/user/greenclaw), which has since been archived.**
+**This is an unofficial continuation of the original [Amethyst Cutting](https://modrinth.com/datapack/amethyst-cutting) datapack/mod made by [greenclaw](https://modrinth.com/user/greenclaw), which has since been archived.**
 
 # Amethyst Cutting Continued
 
