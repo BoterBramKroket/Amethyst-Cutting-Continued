@@ -1,0 +1,12 @@
+**This is an unofficial continuation of [Amethyst Cutting](https://modrinth.com/datapack/amethyst-cutting) datapack/mod made by [greenclaw](https://modrinth.com/user/greenclaw), which has since been archived.**
+
+# Amethyst Cutting Continued
+
+Use a stonecutter to turn an amethyst block into one of the following:
+
+- Amethyst Cluster
+- Large Amethyst Bud
+- Medium Amethyst Bud
+- Small Amethyst Bud
+
+For Minecraft versions 1.17.x up to 26.2, use the original [Amethyst Cutting](https://modrinth.com/datapack/amethyst-cutting).
